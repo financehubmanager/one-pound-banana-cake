@@ -1,0 +1,189 @@
+{
+ "slug": "u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5",
+ "provider": "deepseek",
+ "model": "deepseek/deepseek-v4.1-flash:free",
+ "verdict": "WORTH SUBMIT",
+ "win_rate": 1.0,
+ "n_calls": 4,
+ "total_tokens": 14365,
+ "duels": [
+  [
+   "OLD",
+   {
+    "x": "NEW",
+    "y": "OLD",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "OLD"
+      ],
+      "winner": "NEW",
+      "margin": 2,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A includes bicarb and salt in the mixing step; B lists them but omits them from the method."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A gives more beginner cues: soft butter, eggs one at a time, round tin, and top springs back."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A's 'moist crumb,' 'warm banana scent,' and 'golden crumb' are more appetizing and specific."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "Both have two distinct variations, but A's 'instant espresso' is more precise than B's ambiguous 'espresso'."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B's 'no streaks' and 'sinks the middle' are slightly more specific signs, though both cover all required tips."
+       }
+      ],
+      "reason": "A is more complete and beginner-proof because it includes the bicarb and salt in the method and gives clearer mixing and doneness cues; B's omission of those dry ingredients from the steps is the key difference.",
+      "tokens": 5517
+     },
+     {
+      "order": [
+       "OLD",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 2,
+      "deciding_criterion": 2,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both give the same one-pound formula in lb and grams with mixing, baking, and temperature."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B is clearer for beginners with round tin, soft butter, eggs one at a time, full dry ingredients, and top-springs-back doneness."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A's 'smell from the hall' and 'damp crumb' are more specific, though B's 'moist' is more appetizing."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both offer the same two distinct variations: chocolate-espresso and pecan crumble."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A's tips give sharper signs ('no streaks,' 'sinks the middle') and a more specific banana-flavor note."
+       }
+      ],
+      "reason": "B wins the first differing criterion, beginner clarity, because its method and doneness cues are more explicit; A's later edge in description and tips is not large enough to override.",
+      "tokens": 4428
+     }
+    ],
+    "avg_margin": 2.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 9945
+   }
+  ],
+  [
+   "REF-Donut-Pro",
+   {
+    "x": "NEW",
+    "y": "REF-Donut-Pro",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-Donut-Pro"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is a complete five-pound banana cake with one pound each of flour, butter, sugar, eggs, and bananas in pounds and grams, plus mixing, baking, and temperature; B is not banana cake."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A gives clear sequential beginner-friendly steps, pan size, oven temperature, doneness signs, and timing."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A specifically evokes moist banana crumb, warm aroma, and toffee-like banana flavor; B describes doughnuts well but not banana cake."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A offers two distinct banana-cake variations, while B offers doughnut toppings and is not a five-pound banana cake."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A's tips directly address overmixing for moist crumb, oven opening for even rise, and ripe bananas for banana flavor with reasons."
+       }
+      ],
+      "reason": "Criterion 1 is decisive: Entry A is the required complete five-pound banana cake, while Entry B is a brioche doughnut recipe and therefore fails the primary requirement.",
+      "tokens": 1826
+     },
+     {
+      "order": [
+       "REF-Donut-Pro",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B is the exact one-pound banana cake with lb and gram measures, mixing, baking, and temperature; A is doughnuts."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B gives a simpler beginner sequence with oven temp, tin, doneness, and timing; A is more advanced."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B specifically evokes banana aroma and toffee-like warm crumb; A describes doughnuts, not banana cake."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B's choc-espresso and pecan crumble are distinct banana-cake variations; A's are doughnut toppings."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B's tips cover overmixing/moistness, oven-opening/rise, and ripe-banana flavour with reasons; A's tips are frying-focused."
+       }
+      ],
+      "reason": "Criterion 1 decisively favors B because it is the complete one-pound banana cake with all required ingredients in pounds and grams plus mixing, baking, and temperature; A is a doughnut recipe and fails the core category.",
+      "tokens": 2594
+     }
+    ],
+    "avg_margin": 5.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 4420
+   }
+  ]
+ ]
+}
